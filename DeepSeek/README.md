@@ -10,6 +10,8 @@
 
 四张原图均为 768 × 1024 像素。以下提示词根据成图整理，每段都可独立用于纯文字生图。
 
+**声音参考**　[BreezeBlue 音色库](https://breezeblue.ai/zh/app/voice-library)搜索「大肥鱼」，可选偶像版、机灵版或迷糊版。
+
 ## 主图 · main.png
 
 ```text
