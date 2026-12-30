@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | [文心 Flash](ERNIE/) | 象牙白贝雷帽、金框眼镜、羽毛笔 | [主图](ERNIE/main.png) · [头像](ERNIE/avatar.png) · [表情](ERNIE/expressions.png) · [三视图](ERNIE/turnaround.png) |
 | [DeepSeek](DeepSeek/) | 鲸鳍、渐变蓝长发、蓝白女仆裙 | [主图](DeepSeek/main.png) · [头像](DeepSeek/avatar.png) · [表情](DeepSeek/expressions.png) · [三视图](DeepSeek/turnaround.png) |
-| [豆包](Doubao/) | 巧克力棕短发、红围巾、黑西装 | [主图](Doubao/main.png) · [头像（裁切）](Doubao/avatar.png) · [表情](Doubao/expressions.png) · [三视图](Doubao/turnaround.png) |
+| [豆包](Doubao/) | 巧克力棕短发、红围巾、黑西装 | [主图](Doubao/main.png) · [头像](Doubao/avatar.png) · [表情](Doubao/expressions.png) · [三视图](Doubao/turnaround.png) |
 | [GPT](GPT/) | 白龙角、银白长发、半透明龙翼 | [主图](GPT/main.png) · [头像](GPT/avatar.png) · [表情](GPT/expressions.png) · [三视图](GPT/turnaround.png) |
 | [Claude](Claude/) | 铜橙卷发、放射花发饰、黑色领结 | [主图](Claude/main.png) · [头像](Claude/avatar.png) · [表情](Claude/expressions.png) · [三视图](Claude/turnaround.png) |
 
@@ -36,4 +36,4 @@
 
 ### English
 
-Explore five fan-made character profiles and 20 standalone Chinese image prompts. Each character has a full-body illustration, a portrait, nine expressions and a turnaround. [Doubao’s portrait](Doubao/avatar.png) is cropped from the expression sheet. [ERNIE Flash](ERNIE/) includes a synthesized Mandarin voice sample. Voice references for the other characters link to their original sources.
+Explore five fan-made character profiles and 20 standalone Chinese image prompts. Each character has a full-body illustration, a portrait, nine expressions and a turnaround. [ERNIE Flash](ERNIE/) includes a synthesized Mandarin voice sample. Voice references for the other characters link to their original sources.
